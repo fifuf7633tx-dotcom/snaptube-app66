@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">سناب تيوب</string>
+
+    <!-- Bottom navigation -->
+    <string name="tab_download">تنزيل</string>
+    <string name="tab_play">تشغيل</string>
+    <string name="tab_settings">الإعدادات</string>
+
+    <!-- Home top tabs -->
+    <string name="home_search">بحث</string>
+    <string name="home_youtube">YouTube</string>
+    <string name="home_music">الموسيقى</string>
+    <string name="home_more">المزيد</string>
+    <string name="home_sub">اشتراك</string>
+
+    <!-- Search / home -->
+    <string name="search">بحث</string>
+    <string name="search_hint">ابحث أو ألصق رابط فيديو</string>
+    <string name="search_to_download">ابحث للتنزيل</string>
+    <string name="hot_searches">عمليات بحث رائجة</string>
+    <string name="search_history">سجل البحث</string>
+    <string name="clear_history">مسح</string>
+    <string name="trending">الرائج</string>
+    <string name="recommended">موصى به لك</string>
+    <string name="no_results">لا توجد نتائج</string>
+    <string name="loading">جارٍ التحميل…</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="error_generic">حدث خطأ ما. حاول مرة أخرى.</string>
+    <string name="no_network">لا يوجد اتصال بالإنترنت</string>
+
+    <!-- Sites / More -->
+    <string name="supported_sites">المواقع المدعومة</string>
+    <string name="speed_dial">المواقع الشهيرة</string>
+    <string name="open_site">فتح الموقع</string>
+
+    <!-- Formats -->
+    <string name="choose_format">تنزيل بصيغة…</string>
+    <string name="download_as_music">صوت</string>
+    <string name="download_as_video">فيديو</string>
+    <string name="download_as_subtitle">ترجمة</string>
+    <string name="format_m4a">M4A</string>
+    <string name="format_mp3">MP3</string>
+    <string name="format_audio_only">صوت فقط</string>
+    <string name="format_size_unknown">الحجم غير معروف</string>
+    <string name="remember_choice">تذكر اختياري</string>
+    <string name="download">تنزيل</string>
+    <string name="download_started">بدأ التنزيل</string>
+
+    <!-- Downloads -->
+    <string name="downloading">قيد التنزيل</string>
+    <string name="finished">مكتمل</string>
+    <string name="pause">إيقاف مؤقت</string>
+    <string name="resume">استئناف</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="play">تشغيل</string>
+    <string name="open">فتح</string>
+    <string name="share">مشاركة</string>
+    <string name="my_files">ملفاتي</string>
+    <string name="empty_downloads">لا توجد عمليات تنزيل نشطة</string>
+    <string name="empty_finished">لا توجد ملفات منزّلة بعد</string>
+    <string name="empty_videos">لا توجد فيديوهات</string>
+    <string name="empty_audio">لا توجد ملفات صوتية</string>
+    <string name="merge_failed">تعذر دمج الفيديو والصوت</string>
+    <string name="download_failed">فشل التنزيل</string>
+    <string name="download_complete">اكتمل التنزيل</string>
+    <string name="storage_permission_needed">مطلوب إذن التخزين لحفظ الملفات</string>
+
+    <!-- Settings -->
+    <string name="settings_general">عام</string>
+    <string name="settings_download">التنزيل</string>
+    <string name="settings_notifications">الإشعارات</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_feedback">الملاحظات</string>
+    <string name="settings_share">مشاركة التطبيق</string>
+    <string name="settings_about">حول</string>
+    <string name="settings_account">الحساب</string>
+    <string name="settings_download_tools">أدوات التنزيل</string>
+    <string name="settings_phone_clean">تنظيف الهاتف</string>
+    <string name="settings_info">معلومات</string>
+    <string name="settings_download_dir">مجلد التنزيل</string>
+    <string name="settings_download_dir_desc">اختر مكان حفظ التنزيلات</string>
+    <string name="settings_wifi_only">Wi-Fi فقط</string>
+    <string name="settings_wifi_only_desc">التنزيل عبر Wi-Fi فقط</string>
+    <string name="settings_threads">اتصالات متوازية</string>
+    <string name="settings_threads_desc">تسريع التنزيل متعدد الخيوط</string>
+    <string name="settings_notifications_desc">إظهار إشعارات تقدم التنزيل</string>
+    <string name="theme_system">افتراضي النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="language_english">English</string>
+    <string name="language_arabic">العربية</string>
+    <string name="version">الإصدار</string>
+    <string name="build_number">البناء</string>
+    <string name="about_text">تنزيل فيديوهات حديث وعملي متوافق مع سناب تيوب، مبني باستخدام Jetpack Compose وNewPipeExtractor.</string>
+
+    <!-- Tools -->
+    <string name="download_tools">أدوات التنزيل</string>
+    <string name="recover_deleted">استعادة الملفات المحذوفة</string>
+    <string name="whatsapp_status_saver">حافظ حالات واتساب</string>
+    <string name="vault_title">الخزنة الخاصة</string>
+    <string name="phone_clean">تنظيف الهاتف</string>
+    <string name="cleaner">المنظف</string>
+    <string name="phone_boost">تسريع الهاتف</string>
+    <string name="battery_saver">موفر البطارية</string>
+    <string name="large_files">الملفات الكبيرة</string>
+    <string name="trash">سلة المهملات</string>
+    <string name="whatsapp_clean">تنظيف واتساب</string>
+    <string name="photos">الصور</string>
+    <string name="app_uninstaller">إزالة التطبيقات</string>
+    <string name="tool_coming_soon">تحتاج هذه الأداة إلى أذونات إضافية وسيتم تفعيلها في تحديث لاحق.</string>
+    <string name="whatsapp_no_status">لا توجد حالات واتساب</string>
+    <string name="vault_empty">الخزنة الخاصة فارغة</string>
+    <string name="clean_junk">تنظيف الملفات غير الهامة</string>
+    <string name="clean_done">اكتمل التنظيف</string>
+    <string name="scanning">جارٍ الفحص…</string>
+    <string name="storage_used">المساحة المستخدمة</string>
+    <string name="storage_free">المساحة المتاحة</string>
+    <string name="clean_now">تنظيف الآن</string>
+    <string name="no_large_files">لا توجد ملفات كبيرة</string>
+
+    <!-- Playlist batch download -->
+    <string name="playlist">قائمة التشغيل</string>
+    <string name="playlist_items">%1$d عنصر</string>
+    <string name="batch_mode">نوع التنزيل</string>
+    <string name="batch_quality">جودة الفيديو</string>
+    <string name="select_all">تحديد الكل</string>
+    <string name="download_selected">تنزيل المحدد (%1$d)</string>
+    <string name="batch_preparing">جارٍ تجهيز %1$d من %2$d…</string>
+    <string name="batch_downloading">جارٍ تجهيز التنزيلات…</string>
+    <string name="batch_finished">بدأ تنزيل %1$d ملفات</string>
+
+    <!-- MP3 conversion / background playback -->
+    <string name="converting">جارٍ التحويل إلى MP3…</string>
+    <string name="conversion_done">اكتمل التحويل إلى MP3</string>
+    <string name="conversion_failed">تعذر تحويل هذا الملف إلى MP3</string>
+    <string name="convert_to_mp3">تحويل إلى MP3</string>
+    <string name="play_in_background">تشغيل في الخلفية</string>
+
+    <!-- History -->
+    <string name="history">السجل</string>
+    <string name="history_empty">لا يوجد سجل تنزيلات بعد</string>
+    <string name="copy_link">نسخ الرابط</string>
+    <string name="link_copied">تم نسخ الرابط</string>
+    <string name="no_link">لا يوجد رابط لهذا العنصر</string>
+    <string name="redownload">إعادة التنزيل</string>
+    <string name="merging">جارٍ الدمج</string>
+
+    <!-- Backup / custom folder -->
+    <string name="settings_backup">النسخ الاحتياطي والاستعادة</string>
+    <string name="backup">نسخ احتياطي</string>
+    <string name="backup_desc">تصدير الإعدادات وسجل التنزيلات إلى ملف JSON</string>
+    <string name="restore">استعادة</string>
+    <string name="restore_desc">استيراد الإعدادات وسجل التنزيلات من نسخة احتياطية</string>
+    <string name="backup_done">تم حفظ النسخة الاحتياطية</string>
+    <string name="backup_failed">تعذر حفظ النسخة الاحتياطية</string>
+    <string name="restore_done">تمت الاستعادة</string>
+    <string name="restore_failed">تعذرت استعادة هذه النسخة</string>
+    <string name="settings_download_folder">مجلد التنزيل</string>
+    <string name="app_folder">تخزين التطبيق</string>
+    <string name="reset_folder">استخدام تخزين التطبيق</string>
+    <string name="folder_selected">تم تحديث مجلد التنزيل</string>
+    <string name="folder_error">تعذر الوصول إلى هذا المجلد</string>
+    <string name="folder_reset">ستعود التنزيلات إلى تخزين التطبيق</string>
+
+    <!-- Link capture / errors -->
+    <string name="clipboard_title">تم اكتشاف رابط</string>
+    <string name="clipboard_msg">تم نسخ رابط فيديو إلى الحافظة. هل تريد تنزيله الآن؟</string>
+    <string name="download_now">تنزيل الآن</string>
+    <string name="close">إغلاق</string>
+    <string name="error_title">حدث خطأ</string>
+    <string name="open_browser">فتح في المتصفح</string>
+    <string name="unsupported_link">هذا الرابط غير مدعوم</string>
+    <string name="paste">لصق</string>
+</resources>

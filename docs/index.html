@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SnapTube Premium ডাউনলোড</title>
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--card:#f4f4f4}
+@media(prefers-color-scheme:dark){:root{--bg:#121212;--fg:#eee;--card:#1e1e1e}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px system-ui,sans-serif;display:grid;place-items:center;min-height:100vh}
+main{max-width:480px;padding:24px 16px;text-align:center}
+.card{background:var(--card);border-radius:16px;padding:24px}
+a.btn{display:inline-block;margin-top:16px;padding:14px 28px;border-radius:999px;background:#ffbb00;color:#000;font-weight:700;text-decoration:none}
+small{display:block;margin-top:16px;opacity:.7;line-height:1.5}
+</style></head><body><main><div class="card">
+<h1>SnapTube Premium</h1><p>Android অ্যাপ (APK)</p>
+<a class="btn" id="dl" href="#">APK ডাউনলোড করুন</a>
+<small>ডাউনলোডের পর ফোনের সেটিংসে "অজানা উৎস থেকে ইনস্টল" চালু করে APK খুলুন।<br>
+ফাইলটা না এলে GitHub Actions-এর বিল্ড শেষ হয়েছে কি না দেখুন।</small>
+<small id="rel"></small></div>
+<script>
+// https://<owner>.github.io/<repo>/  ->  owner/repo
+var owner=location.hostname.split('.')[0], repo=location.pathname.split('/')[1];
+var base='https://github.com/'+owner+'/'+repo+'/releases/latest';
+document.getElementById('dl').href=base+'/download/SnapTube-Premium.apk';
+document.getElementById('rel').innerHTML='<a href="'+base+'">সব রিলিজ দেখুন</a>';
+</script></main></body></html>
